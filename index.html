@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>A Little Something for Abegail</title>
+  <meta name="description" content="Some encounters are ordinary, but the feelings they leave behind aren't." />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;600;700&family=Nunito:ital,wght@0,400;0,600;0,700;1,400&family=Quicksand:wght@500;600;700&display=swap" rel="stylesheet" />
+
+    <link rel="stylesheet" href="css/main.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body>
+    <div class="paper-overlay" aria-hidden="true"></div>
+
+    <div class="floating-elements" id="floatingElements" aria-hidden="true"></div>
+
+    <header class="top-bar" role="banner">
+    <div class="progress-wrapper" aria-label="Story progress">
+      <div class="progress-track">
+        <div class="progress-fill" id="progressFill"></div>
+      </div>
+      <span class="progress-label" id="progressLabel">1 / 7</span>
+    </div>
+  </header>
+
+    <aside class="music-player" id="musicPlayer" aria-label="Soundtrack player">
+    <button
+      type="button"
+      class="music-toggle"
+      id="musicToggle"
+      aria-label="Play soundtrack: Na Para Bang by Mariah Deborah"
+      aria-pressed="false"
+    >
+      <span class="music-icon" id="musicIcon" aria-hidden="true">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <polygon points="5 3 19 12 5 21 5 3"></polygon>
+        </svg>
+      </span>
+      <span class="music-info">
+        <span class="music-title">Na Para Bang</span>
+        <span class="music-artist">Mariah Deborah</span>
+      </span>
+      <span class="music-bars" aria-hidden="true">
+        <span></span><span></span><span></span>
+      </span>
+    </button>
+    <p class="music-status sr-only" id="musicStatus" aria-live="polite"></p>
+        <audio id="bgAudio" autoplay preload="auto">
+      <source src="assets/audio/Na Para Bang.mp3" type="audio/mpeg" />
+    </audio>
+  </aside>
+
+    <main id="journey" class="journey">
+
+        <section id="section-1" class="story-section is-active" data-step="1" aria-labelledby="heading-1">
+      <div class="section-inner invitation-layout">
+        <div class="botanical-corner top-left" aria-hidden="true">
+          <svg viewBox="0 0 120 120" width="96" height="96">
+            <path d="M12,108 C22,74 48,46 86,28" stroke="var(--color-warm-brown)" stroke-width="2" fill="none" stroke-linecap="round"/>
+            <path d="M36,78 C20,68 18,52 34,46 C44,58 44,68 36,78 Z" fill="var(--color-soft-pink)" opacity="0.75"/>
+            <path d="M58,54 C52,36 62,24 76,30 C76,44 68,52 58,54 Z" fill="var(--color-rose)" opacity="0.7"/>
+            <circle cx="92" cy="24" r="5" fill="var(--color-muted-mauve)" opacity="0.6"/>
+          </svg>
+        </div>
+
+        <p class="eyebrow handwriting">A little digital scrapbook</p>
+        <h1 id="heading-1" class="hero-title">Hey, Abegail!</h1>
+        <p class="hero-subtitle">
+          I made a little something for you. Nothing too grand, just a few things I've been wanting to share.
+        </p>
+
+                <div class="envelope-stage">
+          <button
+            type="button"
+            class="envelope-btn"
+            id="openEnvelopeBtn"
+            aria-label="Open your little surprise"
+          >
+            <div class="envelope" id="invitationEnvelope">
+              <div class="envelope-back"></div>
+              <div class="envelope-letter-preview">
+                <span class="handwriting">For Ate Abegail</span>
+              </div>
+              <div class="envelope-flap"></div>
+              <div class="envelope-front"></div>
+              <div class="wax-seal" aria-hidden="true">
+                <svg viewBox="0 0 36 36" width="28" height="28">
+                  <path d="M18 29s-9.5-5.8-12.5-11.2C3.2 13.5 5.4 8.5 10 8.5c2.8 0 5 1.7 8 4.6 3-2.9 5.2-4.6 8-4.6 4.6 0 6.8 5 4.5 9.3C27.5 23.2 18 29 18 29z" fill="var(--color-white)"/>
+                </svg>
+              </div>
+            </div>
+            <span class="btn-label">Open your little surprise</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+        <section id="section-2" class="story-section" data-step="2" aria-labelledby="heading-2" hidden>
+      <div class="section-inner">
+        <span class="section-tag handwriting">Chapter I</span>
+        <h2 id="heading-2" class="section-title">A Little Introduction</h2>
+
+        <div class="scrapbook-paper intro-card">
+          <div class="washi-tape" aria-hidden="true"></div>
+          <p class="letter-salutation handwriting">Dear Ate Abegail,</p>
+          <p>Hiii, Ate Abegail!</p>
+          <p>So, I made something for you. HAHAHA. Honestly, I've been thinking of a little way to share some thoughts with you, and I thought this would be a fun and meaningful idea.</p>
+          <p>I know it's not something you would normally expect to receive, but I wanted to make it a little special. I mean, sending a simple message would've been easier, pero where's the fun in that, right?</p>
+          <p>I put some time and effort into this, and I hope you'll enjoy going through every little part of it.</p>
+          <p>There's no need to figure anything out or feel like you have to respond to everything. Just take your time, read whenever you're comfortable, and enjoy the experience.</p>
+          <p>Think of this as a little collection of thoughts that I've been wanting to share with you.</p>
+          <p>Anyway, I hope this makes you smile, even just a little. That's already more than enough for me.</p>
+          <p><strong>Enjoy this little surprise, Ate Abegail!</strong></p>
+          <p class="letter-signoff handwriting">With a little courage,<br /><strong>Rytzz ♡</strong></p>
+          <p class="muted-note handwriting">
+            Tap the little floating notes below to read a few quiet thoughts.
+          </p>
+        </div>
+
+                <div class="floating-notes-grid" role="group" aria-label="Discoverable floating notes">
+          <button type="button" class="note-chip" data-note="0" aria-expanded="false">
+            <span class="note-icon" aria-hidden="true">✿</span>
+            <span class="note-prompt">Note #1</span>
+            <span class="note-reveal">It didn't start with a grand moment—just a quiet impression that stayed.</span>
+          </button>
+          <button type="button" class="note-chip" data-note="1" aria-expanded="false">
+            <span class="note-icon" aria-hidden="true">✦</span>
+            <span class="note-prompt">Note #2</span>
+            <span class="note-reveal">Some people are easy to notice, even in the middle of a busy room.</span>
+          </button>
+          <button type="button" class="note-chip" data-note="2" aria-expanded="false">
+            <span class="note-icon" aria-hidden="true">❀</span>
+            <span class="note-prompt">Note #3</span>
+            <span class="note-reveal">And sometimes, a small "follow back" turns into something you look forward to.</span>
+          </button>
+        </div>
+
+        <div class="section-nav">
+          <button type="button" class="btn-secondary" data-prev="1">Back</button>
+          <button type="button" class="btn-primary" data-next="3">Continue</button>
+        </div>
+      </div>
+    </section>
+
+        <section id="section-3" class="story-section" data-step="3" aria-labelledby="heading-3" hidden>
+      <div class="section-inner">
+        <span class="section-tag handwriting">Chapter III</span>
+        <h2 id="heading-3" class="section-title">The Little Things About You</h2>
+        <div class="scrapbook-paper final-note-card">
+          <p class="letter-salutation handwriting">Dear Ate Abegail,</p>
+          <p>I guess my interest in you didn't really stop at the first impression.</p>
+          <p>Of course, I initially noticed your appearance and your smile. But as we started having little conversations, I found myself becoming interested in other things about you, too.</p>
+          <p>I like how you communicate and how you express yourself. You seem to have this gentle side that I find really nice, and honestly, it's one of the things that makes me appreciate talking to you.</p>
+          <p>Even though we don't get to talk that often, I still enjoy the moments when we do. Kahit simple updates, random chika, or just casual conversations, I genuinely appreciate them.</p>
+          <p>And I know these might seem like small things, but sometimes, it's the little things that make you want to know someone better.</p>
+          <p>I haven't really gotten to know you that much yet, and I'm not going to pretend otherwise. There's still a lot about you that I haven't discovered.</p>
+          <p>Like the things you're passionate about, the stories behind your experiences, the little things that make your day better, and even the random thoughts that cross your mind.</p>
+          <p>I think that's what makes getting to know someone exciting. You don't have to know everything right away. You just get to discover each other as time goes by.</p>
+          <p>And if I get the chance, I'd really like to know more about you, Ate Abegail.</p>
+          <p>Not just the things I initially noticed, but also the person you are beyond those first impressions.</p>
+          <p><strong>Because honestly, there's more to you that I'd love to discover.</strong></p>
+          <p class="letter-signoff handwriting">With genuine admiration,<br /><strong>Rytzz ♡</strong></p>
+        </div>
+        <p class="section-hint handwriting">Tap each card to flip and read</p>
+
+        <div class="cards-grid">
+          <button type="button" class="flip-card" aria-pressed="false">
+            <div class="flip-card-inner">
+              <div class="flip-card-front">
+                <span class="card-number handwriting">01</span>
+                <h3>Your Smile</h3>
+                <span class="flip-cue">Tap to read</span>
+              </div>
+              <div class="flip-card-back">
+                <p>"There's something about your smile that caught my attention and somehow stayed in my thoughts."</p>
+              </div>
+            </div>
+          </button>
+
+          <button type="button" class="flip-card" aria-pressed="false">
+            <div class="flip-card-inner">
+              <div class="flip-card-front">
+                <span class="card-number handwriting">02</span>
+                <h3>The Way You Communicate</h3>
+                <span class="flip-cue">Tap to read</span>
+              </div>
+              <div class="flip-card-back">
+                <p>"I started appreciating how you express yourself. Even our casual conversations made me interested in knowing you more."</p>
+              </div>
+            </div>
+          </button>
+
+          <button type="button" class="flip-card" aria-pressed="false">
+            <div class="flip-card-inner">
+              <div class="flip-card-front">
+                <span class="card-number handwriting">03</span>
+                <h3>Your Gentle Side</h3>
+                <span class="flip-cue">Tap to read</span>
+              </div>
+              <div class="flip-card-back">
+                <p>"There's something comforting about the way you communicate. It's one of those little things I genuinely appreciate."</p>
+              </div>
+            </div>
+          </button>
+
+          <button type="button" class="flip-card" aria-pressed="false">
+            <div class="flip-card-inner">
+              <div class="flip-card-front">
+                <span class="card-number handwriting">04</span>
+                <h3>Getting to Know You</h3>
+                <span class="flip-cue">Tap to read</span>
+              </div>
+              <div class="flip-card-back">
+                <p>"I know there's still so much I don't know about you, and that's actually what makes me want to discover more."</p>
+              </div>
+            </div>
+          </button>
+        </div>
+
+        <div class="section-nav">
+          <button type="button" class="btn-secondary" data-prev="2">Back</button>
+          <button type="button" class="btn-primary" data-next="4">Continue</button>
+        </div>
+      </div>
+    </section>
+
+        <section id="section-4" class="story-section" data-step="4" aria-labelledby="heading-4" hidden>
+      <div class="section-inner">
+        <span class="section-tag handwriting">Chapter IV</span>
+        <h2 id="heading-4" class="section-title">A Little Garden of Thoughts</h2>
+        <p class="section-narrative">
+          For someone studying Agriculture, I thought a small garden might be a fitting way to share what grew quietly over time. Tap each flower to help it bloom.
+        </p>
+
+        <div class="garden-bed" id="gardenBed">
+          <button type="button" class="garden-flower" data-flower="admiration" aria-pressed="false">
+            <svg class="flower-svg" viewBox="0 0 100 120" width="90" height="108" aria-hidden="true">
+              <path class="stem" d="M50 110 Q48 80 50 52" stroke="var(--color-warm-brown)" stroke-width="3" fill="none" stroke-linecap="round"/>
+              <path class="leaf leaf-l" d="M50 86 Q32 76 34 64 Q48 68 50 86 Z" fill="#9BB08D"/>
+              <path class="leaf leaf-r" d="M50 76 Q68 66 66 54 Q52 58 50 76 Z" fill="#849B76"/>
+              <g class="bloom-head">
+                <circle class="petal" cx="50" cy="30" r="12" fill="var(--color-soft-pink)"/>
+                <circle class="petal" cx="35" cy="40" r="12" fill="var(--color-soft-pink)"/>
+                <circle class="petal" cx="65" cy="40" r="12" fill="var(--color-soft-pink)"/>
+                <circle class="petal" cx="40" cy="54" r="12" fill="var(--color-rose)"/>
+                <circle class="petal" cx="60" cy="54" r="12" fill="var(--color-rose)"/>
+                <circle class="center" cx="50" cy="43" r="9" fill="#F4D37E"/>
+              </g>
+            </svg>
+            <span class="flower-label">Admiration</span>
+          </button>
+
+          <button type="button" class="garden-flower" data-flower="appreciation" aria-pressed="false">
+            <svg class="flower-svg" viewBox="0 0 100 120" width="90" height="108" aria-hidden="true">
+              <path class="stem" d="M50 110 Q52 80 50 52" stroke="var(--color-warm-brown)" stroke-width="3" fill="none" stroke-linecap="round"/>
+              <path class="leaf leaf-l" d="M50 86 Q32 76 34 64 Q48 68 50 86 Z" fill="#9BB08D"/>
+              <path class="leaf leaf-r" d="M50 76 Q68 66 66 54 Q52 58 50 76 Z" fill="#849B76"/>
+              <g class="bloom-head">
+                <circle class="petal" cx="50" cy="30" r="12" fill="var(--color-rose)"/>
+                <circle class="petal" cx="35" cy="40" r="12" fill="var(--color-rose)"/>
+                <circle class="petal" cx="65" cy="40" r="12" fill="var(--color-rose)"/>
+                <circle class="petal" cx="40" cy="54" r="12" fill="var(--color-muted-mauve)"/>
+                <circle class="petal" cx="60" cy="54" r="12" fill="var(--color-muted-mauve)"/>
+                <circle class="center" cx="50" cy="43" r="9" fill="#F4D37E"/>
+              </g>
+            </svg>
+            <span class="flower-label">Appreciation</span>
+          </button>
+
+          <button type="button" class="garden-flower" data-flower="curiosity" aria-pressed="false">
+            <svg class="flower-svg" viewBox="0 0 100 120" width="90" height="108" aria-hidden="true">
+              <path class="stem" d="M50 110 Q48 80 50 52" stroke="var(--color-warm-brown)" stroke-width="3" fill="none" stroke-linecap="round"/>
+              <path class="leaf leaf-l" d="M50 86 Q32 76 34 64 Q48 68 50 86 Z" fill="#9BB08D"/>
+              <path class="leaf leaf-r" d="M50 76 Q68 66 66 54 Q52 58 50 76 Z" fill="#849B76"/>
+              <g class="bloom-head">
+                <circle class="petal" cx="50" cy="30" r="12" fill="#E8C5D8"/>
+                <circle class="petal" cx="35" cy="40" r="12" fill="#E8C5D8"/>
+                <circle class="petal" cx="65" cy="40" r="12" fill="#E8C5D8"/>
+                <circle class="petal" cx="40" cy="54" r="12" fill="var(--color-soft-pink)"/>
+                <circle class="petal" cx="60" cy="54" r="12" fill="var(--color-soft-pink)"/>
+                <circle class="center" cx="50" cy="43" r="9" fill="#F4D37E"/>
+              </g>
+            </svg>
+            <span class="flower-label">Curiosity</span>
+          </button>
+
+          <button type="button" class="garden-flower" data-flower="hope" aria-pressed="false">
+            <svg class="flower-svg" viewBox="0 0 100 120" width="90" height="108" aria-hidden="true">
+              <path class="stem" d="M50 110 Q52 80 50 52" stroke="var(--color-warm-brown)" stroke-width="3" fill="none" stroke-linecap="round"/>
+              <path class="leaf leaf-l" d="M50 86 Q32 76 34 64 Q48 68 50 86 Z" fill="#9BB08D"/>
+              <path class="leaf leaf-r" d="M50 76 Q68 66 66 54 Q52 58 50 76 Z" fill="#849B76"/>
+              <g class="bloom-head">
+                <circle class="petal" cx="50" cy="30" r="12" fill="var(--color-soft-pink)"/>
+                <circle class="petal" cx="35" cy="40" r="12" fill="var(--color-rose)"/>
+                <circle class="petal" cx="65" cy="40" r="12" fill="var(--color-rose)"/>
+                <circle class="petal" cx="40" cy="54" r="12" fill="var(--color-soft-pink)"/>
+                <circle class="petal" cx="60" cy="54" r="12" fill="var(--color-soft-pink)"/>
+                <circle class="center" cx="50" cy="43" r="9" fill="#F4D37E"/>
+              </g>
+            </svg>
+            <span class="flower-label">Hope</span>
+          </button>
+        </div>
+
+        <div class="garden-message-box" id="gardenMessageBox" aria-live="polite">
+          <p class="garden-message" id="gardenMessage">Select a flower to see what it holds.</p>
+        </div>
+
+        <div class="garden-complete-banner" id="gardenCompleteBanner" hidden>
+          <p class="handwriting">
+            "Some things grow quietly. You don't always notice when they begin, but eventually, you realize they've become something meaningful."
+          </p>
+        </div>
+
+        <div class="section-nav">
+          <button type="button" class="btn-secondary" data-prev="3">Back</button>
+          <button type="button" class="btn-primary" data-next="5">Continue</button>
+        </div>
+      </div>
+    </section>
+
+        <section id="section-5" class="story-section" data-step="5" aria-labelledby="heading-5" hidden>
+      <div class="section-inner">
+        <span class="section-tag handwriting">Chapter V</span>
+        <h2 id="heading-5" class="section-title">Things I Want You to Understand</h2>
+
+        <div class="letter-container">
+          <button
+            type="button"
+            class="folded-letter-trigger"
+            id="unfoldLetterBtn"
+            aria-expanded="false"
+            aria-controls="fullLetter"
+          >
+            <span class="seal-dot" aria-hidden="true">✉</span>
+            <span>Tap to unfold the letter</span>
+          </button>
+
+          <article class="letter-paper" id="fullLetter" hidden>
+            <p class="letter-salutation handwriting">Dear Ate Abegail,</p>
+            <p>Okay, this might be a little more serious than the previous letters, but I hope you'll hear me out. HAHAHA.</p>
+            <p>There's something I really want you to understand about my intentions.</p>
+            <p>I know you're already in your fourth year, and I can imagine how much you have to deal with right now. You're getting closer to graduation, and I'm sure there are responsibilities, requirements, and personal things that need your attention.</p>
+            <p>I completely understand that, Ate Abegail. I don't want to become another thing you have to worry about.</p>
+            <p>You don't have to feel bad whenever you're busy, and you don't need to explain yourself every time you can't reply. I understand that you have your own life, priorities, and responsibilities outside our conversations.</p>
+            <p>But I also want to be honest with you. I'm not just talking to you because I'm bored or because I simply want someone to chat with.</p>
+            <p>I've developed a genuine interest in you, and I'd really like to know you beyond the occasional conversations we have.</p>
+            <p>I'd love to hear about your day, your experiences, your interests, and even the simplest things that happen in your life. I want to know what makes you happy, what keeps you motivated, and what makes you who you are.</p>
+            <p>And no, I'm not expecting you to share everything immediately. I know comfort and trust take time, and I'm willing to respect that process.</p>
+            <p>I don't want to rush anything or make you feel like you need to give me the same energy just because I'm showing interest.</p>
+            <p>I just want my intentions to be clear. If I'm making an effort to get to know you, it's because I genuinely want to, not because I'm expecting something in return.</p>
+            <p>So please, don't feel pressured. Just be yourself, and let things happen naturally.</p>
+            <p><strong>I'd rather take my time getting to know you than rush something that deserves to be genuine.</strong></p>
+            <p class="letter-signoff handwriting">Always with good intentions,<br /><strong>Rytzz ♡</strong></p>
+          </article>
+        </div>
+
+        <div class="section-nav">
+          <button type="button" class="btn-secondary" data-prev="4">Back</button>
+          <button type="button" class="btn-primary" data-next="6">Continue</button>
+        </div>
+      </div>
+    </section>
+
+        <section id="section-6" class="story-section" data-step="6" aria-labelledby="heading-6" hidden>
+      <div class="section-inner confession-layout">
+        <span class="section-tag handwriting">The Heart of It</span>
+        <h2 id="heading-6" class="section-title">Some Feelings Deserve to Bloom</h2>
+
+                <div class="bloom-stage" id="bloomStage">
+          <svg class="centerpiece-flower" id="centerpieceFlower" viewBox="0 0 220 260" width="220" height="260" aria-hidden="true">
+                        <ellipse cx="110" cy="236" rx="54" ry="10" fill="var(--color-warm-brown)" opacity="0.22" />
+            <g class="flower-roots">
+              <path d="M110 232 Q98 242 88 246" stroke="var(--color-warm-brown)" stroke-width="2" fill="none" stroke-linecap="round"/>
+              <path d="M110 232 Q122 243 132 247" stroke="var(--color-warm-brown)" stroke-width="2" fill="none" stroke-linecap="round"/>
+              <path d="M110 234 Q110 246 106 252" stroke="var(--color-warm-brown)" stroke-width="1.8" fill="none" stroke-linecap="round"/>
+            </g>
+            <ellipse class="flower-seed" cx="110" cy="232" rx="7" ry="5" fill="var(--color-warm-brown)" />
+
+                        <path class="flower-stem" d="M110 232 Q106 175 110 112" stroke="#7A946C" stroke-width="4" fill="none" stroke-linecap="round"/>
+
+                        <path class="flower-leaf-1" d="M109 185 Q75 170 78 148 Q102 156 109 185 Z" fill="#9BB08D"/>
+            <path class="flower-leaf-2" d="M110 162 Q144 146 142 126 Q118 134 110 162 Z" fill="#849B76"/>
+
+                        <g class="flower-corolla">
+              <ellipse class="main-petal p1" cx="110" cy="70" rx="18" ry="30" fill="var(--color-soft-pink)"/>
+              <ellipse class="main-petal p2" cx="84" cy="84" rx="18" ry="28" transform="rotate(-42 84 84)" fill="var(--color-rose)"/>
+              <ellipse class="main-petal p3" cx="136" cy="84" rx="18" ry="28" transform="rotate(42 136 84)" fill="var(--color-rose)"/>
+              <ellipse class="main-petal p4" cx="86" cy="114" rx="17" ry="26" transform="rotate(-115 86 114)" fill="var(--color-soft-pink)"/>
+              <ellipse class="main-petal p5" cx="134" cy="114" rx="17" ry="26" transform="rotate(115 134 114)" fill="var(--color-soft-pink)"/>
+              <circle class="main-center" cx="110" cy="96" r="14" fill="#F4D37E"/>
+            </g>
+          </svg>
+
+          <button type="button" class="btn-primary bloom-trigger" id="bloomTriggerBtn">
+            Watch it bloom
+          </button>
+        </div>
+
+        <div class="confession-reveal-text" id="confessionText" hidden>
+          <p class="confession-highlight">Ate Abegail, I like you.</p>
+          <p>And beyond that, I'd genuinely love to get to know you more seriously.</p>
+          <p>Not because I expect something from you, but because I think you're someone worth taking the time to know.</p>
+        </div>
+
+        <div class="section-nav">
+          <button type="button" class="btn-secondary" data-prev="5">Back</button>
+          <button type="button" class="btn-primary" data-next="7">Continue</button>
+        </div>
+      </div>
+    </section>
+
+        <section id="section-7" class="story-section" data-step="7" aria-labelledby="heading-7" hidden>
+      <div class="section-inner final-layout">
+        <span class="section-tag handwriting">Closing Note</span>
+        <h2 id="heading-7" class="section-title">A Little Something I Want to Tell You</h2>
+
+        <article class="scrapbook-paper final-note-card">
+          <p class="letter-salutation handwriting">Dear Ate Abegail,</p>
+          <p>Well, here we are. We've reached the last letter. HAHAHA.</p>
+          <p>I guess I've shared quite a few thoughts already, but there's still one thing I really want to say without going around it.</p>
+          <p><strong>Ate Abegail, I like you.</strong></p>
+          <p>And I hope you know that I mean it.</p>
+          <p>I didn't really plan for a simple encounter at the Sorsoganon Youth Summit to turn into something like this. I just happened to notice you, got curious about you, and eventually found myself wanting to know you more.</p>
+          <p>Somewhere along the way, that curiosity became genuine admiration and interest.</p>
+          <p>I'm not saying this because I expect you to feel the same way, and I'm definitely not trying to put you in a position where you have to decide something right away.</p>
+          <p>I just think you deserve to know how I genuinely feel.</p>
+          <p>If you're open to it, I'd really love to spend more time with you. More conversations, random chikas, shared experiences, and hopefully, little memories that we'll get to look back on someday.</p>
+          <p>I'd like to know you beyond what we already share through our occasional conversations. I'd like to understand your thoughts, hear your stories, and discover even the simplest things that make you happy.</p>
+          <p>I know we still have a long way to go if we're going to explore that possibility, and I'm perfectly okay with taking things one step at a time.</p>
+          <p>I'm not promising you some perfect story because I know that's not how genuine connections work. But I can be honest about what I want, and I can show you that my intentions are sincere through my actions.</p>
+          <p>And if things turn out differently from what I'm hoping for, I will still respect that. Your feelings matter, too, and I don't want my confession to make you feel otherwise.</p>
+          <p>I just didn't want to keep this to myself when I could simply be honest and let you know.</p>
+          <p>So, thank you, Ate Abegail. Thank you for being someone who made me want to take this little chance. I'm glad I saw you that day, glad I decided to follow you, and even more glad that I got the opportunity to start knowing you.</p>
+          <p>I don't know where this could lead us, but if there's a chance for something more, I'd genuinely be happy to explore it with you.</p>
+          <p>For now, that's all I wanted you to know.</p>
+          <p><strong>I like you, Ate Abegail. And I'd love to know you more, if you'd let me.</strong></p>
+          <p class="letter-signoff handwriting">With sincerity,<br /><strong>Rytzz ♡</strong></p>
+        </article>
+
+        <div class="final-blossom" aria-hidden="true">
+          <svg viewBox="0 0 64 64" width="48" height="48">
+            <circle cx="32" cy="18" r="9" fill="var(--color-soft-pink)"/>
+            <circle cx="20" cy="28" r="9" fill="var(--color-rose)"/>
+            <circle cx="44" cy="28" r="9" fill="var(--color-rose)"/>
+            <circle cx="24" cy="41" r="9" fill="var(--color-soft-pink)"/>
+            <circle cx="40" cy="41" r="9" fill="var(--color-soft-pink)"/>
+            <circle cx="32" cy="31" r="7" fill="#F4D37E"/>
+          </svg>
+        </div>
+        <p class="closing-tagline handwriting">Some things don't need to be rushed. They just need a little time and room to grow.</p>
+
+        <div class="section-nav">
+          <button type="button" class="btn-secondary" data-prev="6">Back</button>
+          <button type="button" class="btn-secondary" id="restartJourneyBtn">Read from the beginning</button>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+    <script src="js/navigation.js"></script>
+  <script src="js/interactions.js"></script>
+  <script src="js/garden.js"></script>
+  <script src="js/letter.js"></script>
+  <script src="js/music.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

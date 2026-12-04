@@ -1,0 +1,52 @@
+@media (max-width: 374px) {
+  .journey {
+    padding: 3.75rem 0.85rem 5.25rem;
+  }
+
+  .envelope {
+    width: min(210px, 78vw);
+    height: 140px;
+  }
+
+  .floating-notes-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .folded-letter-trigger {
+    min-width: 100%;
+    padding: 1.5rem 1.25rem;
+  }
+
+  .music-info {
+    display: none;
+  }
+}
+
+@media (max-width: 600px) {
+  .cards-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .flip-card {
+    height: 165px;
+  }
+
+  .garden-bed {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .letter-paper {
+    padding: 1.5rem 1.2rem;
+  }
+
+  .music-player {
+    bottom: max(0.75rem, env(safe-area-inset-bottom));
+    right: max(0.75rem, env(safe-area-inset-right));
+  }
+}
+
+@media (min-width: 1441px) {
+  .story-section {
+    max-width: 720px;
+  }
+}
