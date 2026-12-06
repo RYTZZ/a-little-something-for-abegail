@@ -17,6 +17,12 @@ window.AppMusic = (function () {
       isPlaying = playing;
       toggle.classList.toggle('is-playing', playing);
       toggle.setAttribute('aria-pressed', String(playing));
+      toggle.setAttribute(
+        'aria-label',
+        playing
+          ? 'Pause soundtrack: Aphrodite by The Ridleys'
+          : 'Play soundtrack: Aphrodite by The Ridleys'
+      );
       icon.innerHTML = playing ? pauseSvg : playSvg;
     }
 
@@ -25,31 +31,9 @@ window.AppMusic = (function () {
     audio.addEventListener('error', () => {
       setPlayingState(false);
       if (status) {
-        status.textContent = 'Audio file not yet added to assets/audio/na-para-bang.mp3.';
+        status.textContent = 'Audio file not yet added to assets/audio/Aphrodite.mp3.';
       }
     });
-
-    function tryAutoplay() {
-      audio.play().then(
-        () => setPlayingState(true),
-        () => {
-          const unlock = () => {
-            if (!isPlaying) {
-              audio.play().then(
-                () => setPlayingState(true),
-                () => {}
-              );
-            }
-            document.removeEventListener('pointerdown', unlock);
-            document.removeEventListener('keydown', unlock);
-          };
-          document.addEventListener('pointerdown', unlock, { once: true });
-          document.addEventListener('keydown', unlock, { once: true });
-        }
-      );
-    }
-
-    tryAutoplay();
 
     toggle.addEventListener('click', () => {
       if (isPlaying) {
@@ -61,7 +45,7 @@ window.AppMusic = (function () {
           () => {
             setPlayingState(false);
             if (status) {
-              status.textContent = 'Unable to play audio. Place na-para-bang.mp3 in assets/audio/.';
+              status.textContent = 'Unable to play audio. Place Aphrodite.mp3 in assets/audio/.';
             }
           }
         );
