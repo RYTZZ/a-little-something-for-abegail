@@ -560,23 +560,120 @@
 
 .music-player {
   position: fixed;
-  bottom: 1rem;
-  right: 1rem;
+  bottom: max(1rem, env(safe-area-inset-bottom));
+  left: max(1rem, env(safe-area-inset-left));
   z-index: 40;
+}
+
+.music-pill {
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+  background: rgba(255, 255, 255, 0.94);
+  backdrop-filter: blur(8px);
+  border: 1.5px solid var(--color-border);
+  border-radius: var(--radius-pill);
+  padding: 0.35rem 0.65rem 0.35rem 0.45rem;
+  box-shadow: 0 8px 22px var(--color-shadow-strong);
 }
 
 .music-toggle {
   display: flex;
   align-items: center;
   gap: 0.65rem;
-  background: rgba(255, 255, 255, 0.94);
-  backdrop-filter: blur(8px);
-  border: 1.5px solid var(--color-border);
-  border-radius: var(--radius-pill);
-  padding: 0.5rem 0.95rem;
-  box-shadow: 0 8px 22px var(--color-shadow-strong);
+  background: transparent;
+  border: none;
+  padding: 0.15rem 0.35rem;
   cursor: pointer;
   color: var(--color-deep-plum);
+}
+
+.music-menu-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  border: none;
+  background: transparent;
+  color: var(--color-muted-mauve);
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.music-menu-btn:hover {
+  background: rgba(246, 200, 208, 0.35);
+}
+
+.music-playlist-menu {
+  position: absolute;
+  bottom: calc(100% + 0.5rem);
+  left: 0;
+  width: 220px;
+  background: rgba(255, 255, 255, 0.97);
+  backdrop-filter: blur(10px);
+  border: 1.5px solid var(--color-border);
+  border-radius: var(--radius-md);
+  padding: 0.6rem;
+  box-shadow: 0 12px 28px var(--color-shadow-strong);
+}
+
+.playlist-controls {
+  display: flex;
+  justify-content: space-between;
+  gap: 0.4rem;
+  margin-bottom: 0.45rem;
+}
+
+.playlist-nav-btn {
+  flex: 1;
+  background: #FFF7F0;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  padding: 0.3rem 0.5rem;
+  font-family: var(--font-display);
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--color-deep-plum);
+  cursor: pointer;
+}
+
+.playlist-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.playlist-item {
+  width: 100%;
+  text-align: left;
+  background: transparent;
+  border: none;
+  border-radius: var(--radius-sm);
+  padding: 0.4rem 0.55rem;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  color: var(--color-deep-plum);
+}
+
+.playlist-item.is-active {
+  background: rgba(246, 200, 208, 0.35);
+}
+
+.playlist-item-title {
+  font-family: var(--font-display);
+  font-size: 0.8rem;
+  font-weight: 700;
+}
+
+.playlist-item-artist {
+  font-size: 0.7rem;
+  color: var(--color-text-muted);
 }
 
 .music-icon {

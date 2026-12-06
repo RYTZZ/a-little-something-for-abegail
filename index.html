@@ -29,31 +29,67 @@
     </div>
   </header>
 
-    <aside class="music-player" id="musicPlayer" aria-label="Soundtrack player">
-    <button
-      type="button"
-      class="music-toggle"
-      id="musicToggle"
-      aria-label="Play soundtrack: Aphrodite by The Ridleys"
-      aria-pressed="false"
-    >
-      <span class="music-icon" id="musicIcon" aria-hidden="true">
-        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-          <polygon points="5 3 19 12 5 21 5 3"></polygon>
+  <aside class="music-player" id="musicPlayer" aria-label="Soundtrack player">
+    <div class="music-pill">
+      <button
+        type="button"
+        class="music-toggle"
+        id="musicToggle"
+        aria-label="Play soundtrack: Na Para Bang by Mariah Deborah"
+        aria-pressed="false"
+      >
+        <span class="music-icon" id="musicIcon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <polygon points="5 3 19 12 5 21 5 3"></polygon>
+          </svg>
+        </span>
+        <span class="music-info">
+          <span class="music-title" id="musicTitle">Na Para Bang</span>
+          <span class="music-artist" id="musicArtist">Mariah Deborah</span>
+        </span>
+        <span class="music-bars" aria-hidden="true">
+          <span></span><span></span><span></span>
+        </span>
+      </button>
+      <button
+        type="button"
+        class="music-menu-btn"
+        id="musicMenuBtn"
+        aria-label="Toggle playlist controls"
+        aria-expanded="false"
+        aria-controls="musicPlaylistMenu"
+      >
+        <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true">
+          <circle cx="5" cy="12" r="2"></circle>
+          <circle cx="12" cy="12" r="2"></circle>
+          <circle cx="19" cy="12" r="2"></circle>
         </svg>
-      </span>
-      <span class="music-info">
-        <span class="music-title">Aphrodite</span>
-        <span class="music-artist">The Ridleys</span>
-      </span>
-      <span class="music-bars" aria-hidden="true">
-        <span></span><span></span><span></span>
-      </span>
-    </button>
+      </button>
+    </div>
+
+    <div class="music-playlist-menu" id="musicPlaylistMenu" hidden>
+      <div class="playlist-controls">
+        <button type="button" class="playlist-nav-btn" id="prevTrackBtn" aria-label="Previous track">‹ Prev</button>
+        <button type="button" class="playlist-nav-btn" id="nextTrackBtn" aria-label="Next track">Next ›</button>
+      </div>
+      <ul class="playlist-list" id="playlistList" aria-label="Playlist">
+        <li>
+          <button type="button" class="playlist-item is-active" data-track="0">
+            <span class="playlist-item-title">Na Para Bang</span>
+            <span class="playlist-item-artist">Mariah Deborah</span>
+          </button>
+        </li>
+        <li>
+          <button type="button" class="playlist-item" data-track="1">
+            <span class="playlist-item-title">Aphrodite</span>
+            <span class="playlist-item-artist">The Ridleys</span>
+          </button>
+        </li>
+      </ul>
+    </div>
+
     <p class="music-status sr-only" id="musicStatus" aria-live="polite"></p>
-    <audio id="bgAudio" preload="metadata" loop>
-      <source src="assets/audio/Aphrodite.mp3" type="audio/mpeg" />
-    </audio>
+    <audio id="bgAudio" preload="metadata"></audio>
   </aside>
 
     <main id="journey" class="journey">

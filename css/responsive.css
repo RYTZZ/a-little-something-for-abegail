@@ -41,7 +41,7 @@
 
   .music-player {
     bottom: max(0.75rem, env(safe-area-inset-bottom));
-    right: max(0.75rem, env(safe-area-inset-right));
+    left: max(0.75rem, env(safe-area-inset-left));
   }
 }
 
